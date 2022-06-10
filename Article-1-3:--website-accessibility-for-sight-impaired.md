@@ -33,5 +33,5 @@ SSML helps the screen readers give emphasis on parts of a sentence when needed. 
 ## Resources
 
 * Tag Archive - Tink - Léonie Watson. (2009, march 10). Tink - Léonie Watson - On Technology, Food & Life in the Digital Age. accessed on 10th of june 2022, of [https://tink.uk/tag/screen-readers/](https://tink.uk/tag/screen-readers/)
-* Web Content Accessibility Guidelines 1.0. (z.d.). Https://Www.W3.Org/TR/WAI-WEBCONTENT/. accessed on 10th of june 2022, of [https://www.w3.org/TR/WAI-WEBCONTENT/](https://www.w3.org/TR/WAI-WEBCONTENT/)
+* Web Content Accessibility Guidelines 1.0. (z.d.). W3. accessed on 10th of june 2022, of [https://www.w3.org/TR/WAI-WEBCONTENT/](https://www.w3.org/TR/WAI-WEBCONTENT/)
 * Speech Synthesis Markup Language (SSML) - Speech-service - Azure Cognitive Services. (z.d.). Microsoft Docs. accessed on 10th of june 2022, of [https://docs.microsoft.com/nl-nl/azure/cognitive-services/speech-service/speech-synthesis-markup?tabs=csharp](https://docs.microsoft.com/nl-nl/azure/cognitive-services/speech-service/speech-synthesis-markup?tabs=csharp)
