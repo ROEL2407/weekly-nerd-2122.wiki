@@ -46,8 +46,19 @@ This one looks easy but there's is a twist to this. Firstly, always set a alt te
 ### Use ARIA Roles
 ARIA roles are values that indicate the function of an element or region for screen readers. ARIA roles include main, form, navigation, and search. This could help the user for example so they can easily understand if they are at a form to fill in an appointment with the doctor or they are at the search field, searching for what kind of book they want to lease at the library.
 
+Example:
+```html
+<div role=”search”>
+    <form action="">
+        <label for="search">Search:</label>
+        <input type="text" id="search" name="search">
+        <input type="submit" value="Submit">
+    </form>
+</div>
+```
 
 ## Resources
-* Tag Archive - Tink - Léonie Watson. (2009, march 10). Tink - Léonie Watson - On Technology, Food & Life in the Digital Age. accessed on 10th of june 2022, of [https://tink.uk/tag/screen-readers/](https://tink.uk/tag/screen-readers/)
+* Tag Archive - Tink - Léonie Watson. (2009, march 10th). Tink - Léonie Watson - On Technology, Food & Life in the Digital Age. accessed on 10th of june 2022, of [https://tink.uk/tag/screen-readers/](https://tink.uk/tag/screen-readers/)
 * Web Content Accessibility Guidelines 1.0. (z.d.). W3. accessed on 10th of june 2022, of [https://www.w3.org/TR/WAI-WEBCONTENT/](https://www.w3.org/TR/WAI-WEBCONTENT/)
 * Speech Synthesis Markup Language (SSML) - Speech-service - Azure Cognitive Services. (z.d.). Microsoft Docs. accessed on 10th of june 2022, of [https://docs.microsoft.com/nl-nl/azure/cognitive-services/speech-service/speech-synthesis-markup?tabs=csharp](https://docs.microsoft.com/nl-nl/azure/cognitive-services/speech-service/speech-synthesis-markup?tabs=csharp)
+* Juviler, J. (2021, march 4th). How to Design Your Website for Screen Reader Accessibility. Hubspot. accessed on 10th of june 2022, of [https://blog.hubspot.com/website/screen-reader-accessibility](https://blog.hubspot.com/website/screen-reader-accessibility)
