@@ -4,7 +4,7 @@ In this article I will be talking about accessibility for sight impaired. Léoni
 
 # Accessibility for sight impaired with speech
 
-## the early days of text to speech
+## The early days of text to speech
 
 The history of accessibility as a whole began in 1999 when W3C came out with the Web Content Accessibility Guidelines 1.0. In this guidelines, the W3C made clear what to do if your website wasn't (totally) accessable for everyone. They pushed this idea to every web content developer so the World Wide Web could be used by everyone without problems.
 
