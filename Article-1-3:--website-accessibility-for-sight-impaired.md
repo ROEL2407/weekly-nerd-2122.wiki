@@ -29,9 +29,25 @@ SSML helps the screen readers give emphasis on parts of a sentence when needed. 
 
 ## How to develop for screen readers and sight impaired people
 
+### Structure your HTML the right way
+Don't use tags for things the are not made for. You should always use a tag that's specified for a task. For example a header tag should always be used on headers. The screen readers could jump from one to another to let the user scan the article that is on your page. By makinbg a header with a p tag for example, it will be skipped while there could be usefull information for a user.
+
+### Indicate what language the text is in
+This one is more for pronunciation of the words. With the language specified, the screen reader knows how to pronounce the words. This will prevent the screen reader in trying, for example, to pronounce Dutch words in English.
+
+Example:
+```html
+<html lang="en">
+```
+
+### Use alt's on image tags
+This one looks easy but there's is a twist to this. Firstly, always set a alt text to an img tag. This will be read out by the screen reader in the place of the image so tell in this text what you see in the image. Secondly, Make this specific as possible. Give the user a full experience. Writing "A boat heaving on the water with a dark blue midnight sky" tells so much more than "A boat in water at night".
+
+### Use ARIA Roles
+ARIA roles are values that indicate the function of an element or region for screen readers. ARIA roles include main, form, navigation, and search. This could help the user for example so they can easily understand if they are at a form to fill in an appointment with the doctor or they are at the search field, searching for what kind of book they want to lease at the library.
+
 
 ## Resources
-
 * Tag Archive - Tink - Léonie Watson. (2009, march 10). Tink - Léonie Watson - On Technology, Food & Life in the Digital Age. accessed on 10th of june 2022, of [https://tink.uk/tag/screen-readers/](https://tink.uk/tag/screen-readers/)
 * Web Content Accessibility Guidelines 1.0. (z.d.). W3. accessed on 10th of june 2022, of [https://www.w3.org/TR/WAI-WEBCONTENT/](https://www.w3.org/TR/WAI-WEBCONTENT/)
 * Speech Synthesis Markup Language (SSML) - Speech-service - Azure Cognitive Services. (z.d.). Microsoft Docs. accessed on 10th of june 2022, of [https://docs.microsoft.com/nl-nl/azure/cognitive-services/speech-service/speech-synthesis-markup?tabs=csharp](https://docs.microsoft.com/nl-nl/azure/cognitive-services/speech-service/speech-synthesis-markup?tabs=csharp)
