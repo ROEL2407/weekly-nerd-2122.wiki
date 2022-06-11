@@ -1,0 +1,3 @@
+This is the third and last article of a short blog about the Weekly Nerd meetings at the minor Web Development. In this blog I will tell you about my experiences, intresting finds and more about the frontend cases that have been presented to me via the minor.
+
+In this article I will be talking about testing. I got the inspiration from the talk of Krijn Hoetmer. Krijn has made a live scoreboard for his badminton club and has tested this in the field. His project is now used at his club.
