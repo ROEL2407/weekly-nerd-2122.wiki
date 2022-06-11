@@ -24,12 +24,30 @@ There are probably way more little or big advantages that can be achieved by ext
 ### Which editor is the best?
 There is not 1 editor that is the best in everyone's situation and preference, but there are some features to look out for.
 
-* **Main features:** Syntax highlighting, auto indentation, auto-completion, brace matching, showing line numbers are present or at least some of them
-* **User experience:** It is easy to write and learn code without to many problems
-* **Speed:** The editor is fast and doesn't take too long to load or process an action
-* **Availability:** Is it available on your operating system
+* **Main features:** Syntax highlighting, auto indentation, auto-completion, brace matching, showing line numbers are present or at least some of them.
+* **User experience:** Is it easy to write and learn code without to many problems?
+* **Speed:** The editor is fast and doesn't take too long to load or process an action.
+* **Availability:** Is the editor available on your operating system?
 * **Git support:** As git is the standard version control system, you will want to ensure your code editor has Git support.
+* **Keyboard shortcuts:** Are keyboard shortcuts supported?
+* **Multiprogramming language support:** Are multiple languages supported for in the future when making a new project in another language?
+* **Multiview:** Can you open multiple files at once next to each other?
+
+With this features, coding becomes way easier and faster.
+
+## Knowledge
+
+When writing code, it obviously is good to know how to write the language that you are using. But knowing everything of the specific language is something not every developer can. What every developer needs to know though is where to look if you run into problems. This is why developers often say "Google is your best friend". Websites like stackoverflow are key for problem solving as you are probably not the first person who ran into a specific problem.
+
+## Extentions
+
+I've already talked briefly about extentions and how it can help you immensely. Extentions are pieces of software you can add to your coding editor to make your experience easier. There are thousands of extensions so which ones you need becomes a tale of preference and situation again. I would like to add that you don't really need to have extensions but they help yoou where needed so they are recommended.
+
+Some extensions you could grab along they way are Linters and Formatters. Linters are a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs. For example, if you don't write a closing ; in javaScript, the linter will notify you so you don't have to search hours for a tiny bug like this.
+
+Formatters are more 
 
 ## Resources
 
 * Talab, Z. (2021, 24th of august). How to Choose A Code Editor. Developer.Com. accessed on 11th of june 2022, of [https://www.developer.com/languages/how-to-choose-a-code-editor/#:%7E:text=Code%20editors%20allow%20coders%20to,syntax%20highlighting%20and%20code%20lookup.](https://www.developer.com/languages/how-to-choose-a-code-editor/#:%7E:text=Code%20editors%20allow%20coders%20to,syntax%20highlighting%20and%20code%20lookup.)
+* Guimarães, G. (2020, 3th july). What is a linter and why your team should use it? SourceLevel. accessed on 11th of june 2022, of [https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it](https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it)
