@@ -57,6 +57,11 @@ Example:
 </div>
 ```
 
+## Conclusion
+I was already made aware by my schooling and the minor that accessibility is something that you know that needs to be done when working on a project, but gets pushed to the back in a corner where it somewhat comes out of again but not really, specially in companies who work with a thight schedule. But the talk of Leonie Watson helped me understand even more that it's something that needs to get a big priority. People who are hold back by the lack of good accessability do not only feel like they are the problem, they also can't do things they need to do for example making an appointment. THis is why we need to stimulate people who run against this problem by seeing accessability as something that isn't just a thig you can push into a corner and never look at it again.
+
+Accessability will always be something that I'm going to push into a company. whether or not it is obvious that it needs to be present. There will always be a person who understands your project another way or can't use your project the way you've intended. That's why it's so important.
+
 ## Resources
 * Tag Archive - Tink - Léonie Watson. (2009, march 10th). Tink - Léonie Watson - On Technology, Food & Life in the Digital Age. accessed on 10th of june 2022, of [https://tink.uk/tag/screen-readers/](https://tink.uk/tag/screen-readers/)
 * Web Content Accessibility Guidelines 1.0. (z.d.). W3. accessed on 10th of june 2022, of [https://www.w3.org/TR/WAI-WEBCONTENT/](https://www.w3.org/TR/WAI-WEBCONTENT/)
