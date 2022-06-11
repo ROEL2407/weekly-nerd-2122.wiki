@@ -35,11 +35,11 @@ There is not 1 editor that is the best in everyone's situation and preference, b
 
 With this features, coding becomes way easier and faster.
 
-## Knowledge
+### Knowledge
 
 When writing code, it obviously is good to know how to write the language that you are using. But knowing everything of the specific language is something not every developer can. What every developer needs to know though is where to look if you run into problems. This is why developers often say "Google is your best friend". Websites like stackoverflow are key for problem solving as you are probably not the first person who ran into a specific problem.
 
-## Extentions
+### Extentions
 
 I've already talked briefly about extentions and how it can help you immensely. Extentions are pieces of software you can add to your coding editor to make your experience easier. There are thousands of extensions so which ones you need becomes a tale of preference and situation again. I would like to add that you don't really need to have extensions but they help you where needed so they are recommended.
 
@@ -73,6 +73,6 @@ The talk from Chanel of Triple was a good way to look at a fairly big company an
 
 ## Resources
 
-* Talab, Z. (2021, 24th of august). How to Choose A Code Editor. Developer.Com. accessed on 11th of june 2022, of [https://www.developer.com/languages/how-to-choose-a-code-editor/#:%7E:text=Code%20editors%20allow%20coders%20to,syntax%20highlighting%20and%20code%20lookup.](https://www.developer.com/languages/how-to-choose-a-code-editor/#:%7E:text=Code%20editors%20allow%20coders%20to,syntax%20highlighting%20and%20code%20lookup.)
-* Guimarães, G. (2020, 3th july). What is a linter and why your team should use it? SourceLevel. accessed on 11th of june 2022, of [https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it](https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it)
-* Schäferhoff, N. (2019, 10th of juli). Code Formatting and Code Comments – A Beginner’s Guide to Do It Right. Torque. accessed on 11th of june 2022, of [https://torquemag.io/2019/07/code-formatting-guide/](https://torquemag.io/2019/07/code-formatting-guide/)
+* Talab, Z. (2021, 24th of august). How to Choose A Code Editor. Developer.Com. Accessed on 11th of june 2022, of [https://www.developer.com/languages/how-to-choose-a-code-editor/#:%7E:text=Code%20editors%20allow%20coders%20to,syntax%20highlighting%20and%20code%20lookup.](https://www.developer.com/languages/how-to-choose-a-code-editor/#:%7E:text=Code%20editors%20allow%20coders%20to,syntax%20highlighting%20and%20code%20lookup.)
+* Guimarães, G. (2020, 3th july). What is a linter and why your team should use it? SourceLevel. Accessed on 11th of june 2022, of [https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it](https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it)
+* Schäferhoff, N. (2019, 10th of juli). Code Formatting and Code Comments – A Beginner’s Guide to Do It Right. Torque. Accessed on 11th of june 2022, of [https://torquemag.io/2019/07/code-formatting-guide/](https://torquemag.io/2019/07/code-formatting-guide/)
