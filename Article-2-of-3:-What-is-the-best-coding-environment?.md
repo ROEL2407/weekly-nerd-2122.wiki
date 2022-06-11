@@ -21,7 +21,7 @@ In my eyes, the advantages of coding editors compared to a notepad are way bigge
 
 There are probably way more little or big advantages that can be achieved by extensions that can be installed in the editor itself.
 
-** Which editor is the best? **
+### Which editor is the best?
 There is not 1 editor that is the best in everyone's situation and preference, but there are some features to look out for.
 
 * **Main features:** Syntax highlighting, auto indentation, auto-completion, brace matching, showing line numbers are present or at least some of them
